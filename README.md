@@ -11,7 +11,7 @@ CreativeOS gives screenwriters one place, built on Hollywood Studios' Vault, to 
 | Name | GitHub Handle | Contribution |
 |------|---------------|--------------|
 | Yunzhe Zheng | @YunzheOVE | Writing space (screenplay editor, PDF import), secure document sharing, reading analytics, version history, and team collaboration |
-| _Teammate name_ | _@handle_ | _AI budgeting: to be filled in_ |
+| Sharvi Arora | @file-exe-not-evailable | AI budgeting research (Workstation OS), project management, team coordination |
 | _Teammate name_ | _@handle_ | _To be filled in_ |
 | _Teammate name_ | _@handle_ | _To be filled in_ |
 
