@@ -13,6 +13,7 @@ CreativeOS gives screenwriters one place, built on Hollywood Studios' Vault, to 
 | Yunzhe Zheng | @YunzheOVE | Writing space (screenplay editor, PDF import), secure document sharing, reading analytics, version history, and team collaboration |
 | Sharvi Arora | @file-exe-not-evailable | AI budgeting research (Workstation OS), project management, team coordination |
 | Han Le          | @han-hangoc-le          | AI budgeting: made the CRG script analysis reliable, and tested it on real screenplays |
+| Carolyn Lu | @carolynlu | Dataset exploration, initial CRG model testing and AI budgeting research |
 | _Teammate name_ | _@handle_ | _To be filled in_ |
 
 ---
@@ -73,7 +74,7 @@ This project is part of the Break Through Tech AI Program's AI Studio, where fel
 **Our scope.** The team split the work into two workstreams:
 
 - **Writing, sharing and collaboration** (Yunzhe): bring writing, secure sharing, reading analytics, version history and teamwork into Vault, so the script and its full history stay in one place.
-- **AI budgeting** (Sharvi, Han Le, _team members_): estimate production cost from a screenplay using Hollywood Studios' CRG analysis pipeline. The pipeline reads a script, breaks it into scenes, analyses its four acts, and scores it on Coverage (story quality), Relativity (market fit) and Greenlight (readiness to produce). Han Le made this pipeline reliable and able to read full-length scripts. _Production breakdown: to be filled in._
+- **AI budgeting** (Sharvi, Han Le, Carolyn, _team members_): estimate production cost from a screenplay using Hollywood Studios' CRG analysis pipeline. The pipeline reads a script, breaks it into scenes, analyses its four acts, and scores it on Coverage (story quality), Relativity (market fit) and Greenlight (readiness to produce). Han Le made this pipeline reliable and able to read full-length scripts. _Production breakdown: to be filled in._
 
 **Why it matters.** Unreleased scripts are valuable intellectual property. Controlling who can read a script, tracing a leak back to its source, and keeping a dated record of every draft protects writers and supports chain of title.
 
