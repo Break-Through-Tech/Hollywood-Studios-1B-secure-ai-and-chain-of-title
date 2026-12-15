@@ -14,7 +14,7 @@ CreativeOS gives screenwriters one place, built on Hollywood Studios' Vault, to 
 | Sharvi Arora | @file-exe-not-evailable | AI budgeting research (Workstation OS), project management, team coordination |
 | Han Le          | @han-hangoc-le          | AI budgeting: made the CRG script analysis reliable, and tested it on real screenplays |
 | Carolyn Lu | @carolynlu | Dataset exploration, initial CRG model testing and AI budgeting research |
-| _Teammate name_ | _@handle_ | _To be filled in_ |
+| Sreenidhi Palaniappan| @SreenidhiP | Dataset exploration, CRG model testing, workstation OS research, and initial fine-tuning|
 
 ---
 
